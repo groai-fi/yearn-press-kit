@@ -15,7 +15,7 @@
 	"dependencies": {
 		"@yearn-finance/web-lib": "^0.13.27",
 		"autoprefixer": "^10.4.8",
-		"axios": "^0.27.2",
+		"axios": "^0.36.0",
 		"babel-loader": "^8.2.5",
 		"ethcall": "^4.8.2",
 		"ethers": "^5.6.9",
